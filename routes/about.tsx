@@ -43,7 +43,7 @@ function AboutPage() {
               colonization and the resilience of its African ancestors, Grenada's
               story is layered, lyrical, and proudly its own. Today fewer than
               115,000 Grenadians share their island with travelers seeking
-              something rarer than luxury: authenticity.
+              something rarer than luxury: authenticityf.
             </p>
           </motion.div>
 
